@@ -12,7 +12,7 @@
   const api = (rel) => BASE + 'api/' + rel.replace(/^\//, '');
   const url = (rel) => BASE + rel.replace(/^\//, '');
 
-  // Initialize Socket.IO connection for real-time updates.
+  // Setup Socket.IO connection for real-time updates.
   const socket = io({ path: BASE + 'socket.io' });
   const SLIDE_DURATION = 8000;
   const VIDEO_MAX_DURATION = 45000;
