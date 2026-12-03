@@ -1,6 +1,6 @@
 # Disposable Camera — UI/UX Overhaul + Subdirectory Fix
 
-## 1. CRITICAL: Sub-path support (`/cam` or any base)
+## 1. CRITICAL: Sub-path support (`/cam` or any base path)
 
 - **`server.js`** — All routes, static files, and Socket.IO are now mounted on
   a configurable `BASE_PATH` (env var). Set `BASE_PATH=/cam` to serve the app
