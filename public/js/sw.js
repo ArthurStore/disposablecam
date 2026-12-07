@@ -1,4 +1,4 @@
-const CACHE_NAME = 'disposable-cam-v7';
+const CACHE_NAME = 'disposable-cam-v8';
 const SHELL_ASSETS = [
   './',
   'css/style.css',
