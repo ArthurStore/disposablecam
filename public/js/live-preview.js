@@ -14,7 +14,7 @@
 
   // Initialize Socket.IO connection.
   const socket = io({ path: BASE + 'socket.io' });
-  const SLIDE_DURATION = 8000;
+  const SLIDE_DURATION = 8000; // milliseconds per slide
   const VIDEO_MAX_DURATION = 45000;
 
   let uploads = [];
