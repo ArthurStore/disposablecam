@@ -26,7 +26,7 @@ body {
 
 .hidden { display: none !important; }
 
-/* ─── Login ─── */
+/* ─── Authentication Login Screen ─── */
 #login-screen {
   display: flex;
   align-items: center;
