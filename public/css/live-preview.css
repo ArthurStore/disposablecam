@@ -13,7 +13,6 @@ body {
 .hidden { display: none !important; }
 
 #waiting-screen {
-  /* Centered flex container for initial projector connection */
   height: 100vh;
   display: flex;
   flex-direction: column;
