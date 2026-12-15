@@ -14,7 +14,7 @@ const adminPinSchema = new mongoose.Schema({
 
 adminPinSchema.pre('save', async function (next) {
   if (!this.isModified('pin')) return next();
-  this.pin = await bcrypt.hash(this.pin, 12);
+  this.pin = await bcrypt.hash(this.pin, 12); // Using 12 salt rounds for enhanced security
   next();
 });
 
