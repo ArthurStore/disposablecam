@@ -4,7 +4,7 @@ A Progressive Web App (PWA) for retreat events — capture photos & videos with 
 
 ## Features
 
-- **Mobile-First PWA** — Installable on Android & iOS, works offline for shell assets
+- **Mobile-First PWA** — Installable on Android & iOS, works offline for shell assets (cached via service worker)
 - **Disposable Camera UI** — Dark-mode aesthetic with flash/shutter animations, haptic feedback, and audio effects
 - **Photo & Video Capture** — Front/back camera toggle, mirroring, optional Snapchat-style captions
 - **Personal Gallery** — Each participant sees only their uploads, with delete capability
