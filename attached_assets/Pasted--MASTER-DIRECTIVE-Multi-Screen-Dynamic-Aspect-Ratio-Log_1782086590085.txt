@@ -1,4 +1,4 @@
-### MASTER DIRECTIVE (v2.1): Multi-Screen Dynamic Aspect Ratio Logic, Full-Resolution Modal Repair, and Duplicate Caption Stripping (Ref: /live, /recap, and main app templates)
+### MASTER DIRECTIVE: Multi-Screen Dynamic Aspect Ratio Logic, Full-Resolution Modal Repair, and Duplicate Caption Stripping (Ref: /live, /recap, and main app templates)
 
 
 
