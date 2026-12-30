@@ -1,7 +1,7 @@
 {
   "name": "disposable-camera-project",
   "version": "1.0.0",
-  "description": "Disposable Web Camera & Live Moments - PWA for retreat events",
+  "description": "Disposable Web Camera and Live Moments - PWA for retreat events",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
