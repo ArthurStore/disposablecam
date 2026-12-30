@@ -1,6 +1,7 @@
 const mongoose = require('mongoose');
 
 // Establish database connection with mongoose
+// TODO: Consider adding connection timeout options
 const connectDB = async () => {
   try {
     const conn = await mongoose.connect(process.env.MONGODB_URI);
