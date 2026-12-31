@@ -32,7 +32,7 @@ const io = new Server(server, {
   maxHttpBufferSize: 50 * 1024 * 1024
 });
 
-/** Live app clients keyed by participant number */
+/** Active socket clients keyed by participant number */
 const connectedClients = new Map();
 
 function normPresencePn(n) {
