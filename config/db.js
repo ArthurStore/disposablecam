@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-// Establish primary database connection using mongoose
+// Establish database connection with mongoose
 const connectDB = async () => {
   try {
     const conn = await mongoose.connect(process.env.MONGODB_URI);
